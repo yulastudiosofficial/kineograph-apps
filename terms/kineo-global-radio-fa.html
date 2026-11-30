@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>شرایط خدمات — Kineo Global Radio (Kineograph)</title>
+<link rel="icon" href="../kineo-global-radio-icon.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0B1626; --splash:#0D1E2E; --navy-light:#1E3658; --cream:#F6EFE0;
+    --gold:#D9A441; --gold-light:#EFC978; --sunset:#E8975A; --gold-deep:#a87c22;
+    --teal:#14373a;
+    --bg:#F6EFE0; --bg-2:#efe5cd; --ink:#14222f; --ink-2:#4a5a68; --line:#ddd0ac;
+    --card:#fffdf4; --footer:#081020;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0B1626; --bg-2:#0D1E2E; --ink:#F6EFE0; --ink-2:#bcc9d4; --line:#1E3658;
+      --card:#10233a; --gold-deep:#EFC978;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Manrope",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .hero{background:linear-gradient(160deg,#14373a 0%,#0D1E2E 55%,#1E3658 130%);color:#F6EFE0;padding:26px 20px 52px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;inset:auto -10% -140px -10%;height:220px;background:radial-gradient(ellipse at center, rgba(232,151,90,.22), transparent 65%);pointer-events:none}
+  .wrap{max-width:1060px;margin:0 auto;position:relative;z-index:1}
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand img{width:34px;height:auto}
+  .brand-name{font-family:"Cinzel",Georgia,serif;font-weight:800;letter-spacing:.16em;font-size:15px;text-transform:uppercase;color:#F6EFE0;line-height:1}
+  .brand-sub{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:800;margin-top:5px;display:block}
+  .top-link{font-size:14px;font-weight:700;color:#F6EFE0;text-decoration:none;border:1px solid rgba(246,239,224,.35);padding:10px 16px;border-radius:999px;display:inline-flex;align-items:center;min-height:44px;background:rgba(255,255,255,.05)}
+  .top-link:hover{border-color:var(--gold);color:var(--gold-light)}
+  .hero-copy{max-width:760px;margin:40px auto 0;text-align:center}
+  .hero-windmill{width:150px;height:auto;margin:0 auto}
+  .hero-copy h1{font-family:"Cinzel",Georgia,serif;font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:clamp(26px,5.5vw,40px);line-height:1.15;margin:22px 0 0;color:#F6EFE0}
+  .hero-copy h1 span{color:var(--gold)}
+  .hero-line{font-size:clamp(16.5px,2.4vw,19px);line-height:1.65;color:#d8e2ea;margin:18px auto 0;max-width:620px}
+  .hero-nav{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:30px}
+  .hero-nav a{font-size:13.5px;font-weight:800;letter-spacing:.02em;border:1px solid rgba(246,239,224,.25);background:rgba(255,255,255,.06);padding:10px 15px;border-radius:999px;color:#f2ead3;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+  .hero-nav a:hover{border-color:var(--gold);color:var(--gold-light)}
+  main{padding:40px 20px 8px}
+  .narrow{max-width:760px;margin:0 auto}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px 28px 12px;box-shadow:0 12px 32px rgba(11,22,38,.09)}
+  @media (prefers-color-scheme: dark){.card{box-shadow:0 12px 32px rgba(0,0,0,.35)}}
+  .card h1{font-family:"Cinzel",Georgia,serif;font-weight:800;color:var(--ink);font-size:clamp(26px,4vw,34px);line-height:1.15;margin:0 0 14px;letter-spacing:.02em;text-transform:uppercase}
+  .card h1 span{color:var(--gold-deep)}
+  .meta{margin:0 0 8px;font-size:15px;color:var(--ink-2)}
+  .meta strong{color:var(--ink)}
+  .card h2{font-family:"Cinzel",Georgia,serif;font-weight:700;color:var(--gold-deep);font-size:18.5px;letter-spacing:.04em;margin:28px 0 8px;text-transform:uppercase}
+  .card p{margin:0 0 14px;font-size:16px}
+  .card a{color:var(--gold-deep);font-weight:600}
+  .langnav{margin:26px 0 4px;padding-top:18px;border-top:1px solid var(--line);font-size:14.5px;color:var(--ink-2)}
+  .langnav a{margin:0 4px}
+  footer{background:var(--footer);color:#8fa4b8;margin-top:40px;padding:26px 20px 34px;text-align:center}
+  footer img{width:40px;height:auto;margin:0 auto 8px}
+  footer p{margin:0;color:#c9d4e2;font-size:14px}
+  footer a{color:var(--gold);text-decoration:none;font-weight:700}
+  footer .slogan{margin-top:8px;color:var(--gold);font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="https://kineograph.us/" aria-label="Kineograph — main site">
+        <img src="../windmill-512.png" alt="The Kineograph wooden windmill">
+        <span><span class="brand-name">Kineograph</span><span class="brand-sub">Apps</span></span>
+      </a>
+      <a class="top-link" href="https://kineograph.us/">Visit kineograph.us →</a>
+    </div>
+    <div class="hero-copy">
+      <img class="hero-windmill" src="../kineo-global-radio-icon.webp" alt="Kineo Global Radio — windmill in a gold circle">
+      <h1>شرایط خدمات — <span>Kineo Global Radio</span></h1>
+      <p class="hero-line">این شرایط، قوانین استفاده از Kineo Global Radio را توضیح می‌دهد. با نصب یا استفاده از برنامه، آن‌ها را می‌پذیری. Kineo Global Radio توسط Kineograph منتشر می‌شود.</p>
+      <nav class="hero-nav" aria-label="On this page">
+        <a href="./">← بازگشت به شرایط خدمات</a>
+        <a href="../index.html">Kineograph Apps</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="narrow">
+    <div class="card">
+      <h1>شرایط خدمات — <span>Kineo Global Radio</span></h1>
+      <p class="meta"><strong>آخرین به‌روزرسانی:</strong> ۹ آذر ۱۴۰۵</p>
+      <p class="meta"><strong>برنامه:</strong> Kineo Global Radio, by Kineograph</p>
+      <p class="meta"><strong>وب‌سایت:</strong> <a href="https://apps.kineograph.us">https://apps.kineograph.us</a></p>
+
+      <h2>برنامه</h2>
+      <p>Kineo Global Radio یک برنامه رادیویی رایگان است. دانلود آن رایگان است و استفاده از آن رایگان است. حساب کاربری، ورود و خرید درون‌برنامه‌ای ندارد. برنامه تبلیغات Google AdMob را نشان می‌دهد.</p>
+      <h2>ایستگاه‌های رادیویی و پادکست‌ها</h2>
+      <p>ایستگاه‌های رادیویی و پادکست‌های داخل برنامه متعلق به ایستگاه‌ها و برنامه‌هایی هستند که آن‌ها را می‌سازند — Kineograph مالک آن‌ها نیست. ایستگاه‌ها و برنامه‌ها می‌توانند تغییر کنند، از پخش خارج شوند یا در دسترس نباشند و Kineograph نمی‌تواند قول بدهد که یک ایستگاه یا برنامه خاص همیشه در دسترس خواهد بود. پخش‌ها و قسمت‌ها مستقیماً از سرورهای خودِ ایستگاه‌ها و برنامه‌ها پخش می‌شوند.</p>
+      <h2>علاقه‌مندی‌ها و تنظیمات تو</h2>
+      <p>علاقه‌مندی‌ها، پیش‌تنظیم‌ها، ایستگاه‌های اخیراً پخش‌شده، پیشرفت پادکست و انتخاب زبان تو فقط روی دستگاه خودت، در حافظه محلی برنامه، ذخیره می‌شوند. هرگز به Kineograph یا هیچ‌کس دیگری فرستاده نمی‌شوند و اگر برنامه را حذف کنی، پاک می‌شوند.</p>
+      <h2>تبلیغات</h2>
+      <p>برنامه تبلیغات Google AdMob را نشان می‌دهد. AdMob ممکن است از شناسه تبلیغاتی دستگاه تو، اطلاعات دستگاه و مکان تقریبی برای نشان دادن تبلیغات به تو استفاده کند. می‌توانی تبلیغات را در تنظیمات اندروید (تنظیمات ← حریم خصوصی ← تبلیغات) محدود کنی.</p>
+      <h2>استفاده منصفانه از برنامه</h2>
+      <p>برنامه را برای خودت استفاده کن و از آن سوءاستفاده نکن. تلاش نکن آن را خراب کنی، کپی کنی، یا آن یا هر بخشی از آن را به‌عنوان مال خودت بفروشی. برنامه، نام آن، آثار هنری آن و آسیاب بادی Kineograph متعلق به Kineograph است. ایستگاه‌ها و پادکست‌ها ملک صاحبانشان باقی می‌مانند.</p>
+      <h2>اشتراک‌گذاری</h2>
+      <p>اگر روی <strong>اشتراک‌گذاری</strong> بزنی، برنامه صفحه اشتراک‌گذاری خودِ گوشی‌ات را باز می‌کند تا بتوانی پیوند یک ایستگاه یا قسمت را به برنامه‌ای که انتخاب می‌کنی بفرستی (مثلاً واتساپ یا پیام‌ها). Kineograph چیزی را که به اشتراک می‌گذاری نمی‌بیند، ذخیره نمی‌کند و دریافت نمی‌کند.</p>
+      <h2>تغییرات برنامه</h2>
+      <p>ممکن است هر از گاهی برنامه را به‌روزرسانی کنیم — برای رفع مشکلات، افزودن ایستگاه‌ها یا برنامه‌ها، یا بهبود آن. یک به‌روزرسانی ممکن است ظاهر یا نحوه کار برنامه را تغییر دهد.</p>
+      <h2>برنامه همان‌طور که هست</h2>
+      <p>Kineo Global Radio همان‌طور که هست ارائه می‌شود. ما تلاش می‌کنیم آن را خوب نگه داریم، اما نمی‌توانیم قول بدهیم همیشه در دسترس باشد یا بدون مشکل.</p>
+      <h2>تغییرات این شرایط</h2>
+      <p>هر تغییری در این شرایط در اینجا یافت می‌شود: <a href="https://apps.kineograph.us/terms/kineo-global-radio-fa.html">https://apps.kineograph.us/terms/kineo-global-radio-fa.html</a>.</p>
+      <h2>تماس</h2>
+      <p>سؤالی درباره این شرایط یا درباره Kineo Global Radio داری: ایمیل بزن به <a href="mailto:awards@kineograph.us">awards@kineograph.us</a>.</p>
+      <p class="langnav"><strong>همچنین در دسترس به زبان‌های:</strong> <a href="kineo-global-radio.html">English</a> · <a href="kineo-global-radio-es.html">Español</a> · <a href="kineo-global-radio-de.html">Deutsch</a> · <a href="kineo-global-radio-fr.html">Français</a> · <a href="kineo-global-radio-pt.html">Português</a> · <a href="kineo-global-radio-it.html">Italiano</a> · <a href="kineo-global-radio-nl.html">Nederlands</a> · <a href="kineo-global-radio-pl.html">Polski</a> · <a href="kineo-global-radio-ar.html">العربية</a> · <a href="kineo-global-radio-ru.html">Русский</a> · <a href="kineo-global-radio-zh.html">中文</a> · <a href="kineo-global-radio-hi.html">हिन्दी</a> · <a href="kineo-global-radio-tr.html">Türkçe</a> · <a href="kineo-global-radio-ja.html">日本語</a> · <a href="kineo-global-radio-id.html">Bahasa Indonesia</a> · <a href="kineo-global-radio-th.html">ไทย</a> · <a href="kineo-global-radio-fa.html">فارسی</a> · <a href="kineo-global-radio-he.html">עברית</a></p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <img src="../kineo-global-radio-icon.webp" alt="Kineo Global Radio">
+  <p>A Kineograph App • <a href="https://kineograph.us">kineograph.us</a></p>
+  <p class="slogan">Kineo Global Radio</p>
+</footer>
+
+</body>
+</html>
